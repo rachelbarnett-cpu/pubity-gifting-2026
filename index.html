@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pubity Group — Client Gifting Guide 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', sans-serif; background: #080808; color: #fff; }
+
+  /* HEADER */
+  .header {
+    text-align: center;
+    padding: 70px 20px 50px;
+    background: radial-gradient(ellipse at 50% 0%, #1a0d2e 0%, #080808 70%);
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -100px; left: 50%;
+    transform: translateX(-50%);
+    width: 600px; height: 300px;
+    background: radial-gradient(ellipse, rgba(155,109,255,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .eyebrow {
+    font-size: 11px; font-weight: 700; letter-spacing: 4px;
+    text-transform: uppercase; color: #9b6dff; margin-bottom: 20px;
+  }
+  .header h1 {
+    font-size: 52px; font-weight: 900; letter-spacing: -2px;
+    line-height: 1.05; margin-bottom: 16px;
+  }
+  .header h1 em {
+    font-style: normal;
+    background: linear-gradient(135deg, #9b6dff 0%, #ff6b9d 50%, #ffb347 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .header p { color: #666; font-size: 15px; max-width: 480px; margin: 0 auto; }
+
+  /* UNIVERSAL BANNER */
+  .universal-banner {
+    max-width: 1160px;
+    margin: 0 auto 10px;
+    padding: 0 24px;
+  }
+  .universal-banner .banner-inner {
+    background: linear-gradient(135deg, rgba(155,109,255,0.08) 0%, rgba(255,107,157,0.05) 100%);
+    border: 1px solid rgba(155,109,255,0.2);
+    border-radius: 16px;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .banner-label {
+    font-size: 10px; font-weight: 800; letter-spacing: 2.5px;
+    text-transform: uppercase; color: #9b6dff; white-space: nowrap;
+  }
+  .banner-items {
+    display: flex; gap: 12px; flex-wrap: wrap;
+  }
+  .banner-pill {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 12px; font-weight: 600; color: #ccc;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .banner-pill span { font-size: 14px; }
+
+  /* TIERS GRID */
+  .tiers {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 20px 24px 50px;
+    align-items: start;
+  }
+
+  .tier {
+    border-radius: 28px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s;
+  }
+
+  /* BRONZE */
+  .tier.bronze { background: #100a04; border: 1px solid rgba(160,90,30,0.35); }
+  .tier.bronze .band { background: linear-gradient(90deg, #5c3310, #c47c2a, #5c3310); }
+  .tier.bronze .accent { color: #c47c2a; }
+  .tier.bronze .dot { background: #c47c2a; }
+  .tier.bronze .tag { background: rgba(196,124,42,0.15); color: #c47c2a; border: 1px solid rgba(196,124,42,0.3); }
+
+  /* SILVER */
+  .tier.silver {
+    background: #0d0d0d; border: 1px solid rgba(180,180,180,0.25);
+    transform: scale(1.025);
+    box-shadow: 0 0 80px rgba(200,200,200,0.05), 0 0 0 1px rgba(180,180,180,0.15);
+  }
+  .tier.silver .band { background: linear-gradient(90deg, #444, #c0c0c0, #444); }
+  .tier.silver .accent { color: #c0c0c0; }
+  .tier.silver .dot { background: #c0c0c0; }
+  .tier.silver .tag { background: rgba(192,192,192,0.12); color: #c0c0c0; border: 1px solid rgba(192,192,192,0.25); }
+
+  /* GOLD */
+  .tier.gold {
+    background: #0c0900; border: 1px solid rgba(200,160,0,0.35);
+    box-shadow: 0 0 80px rgba(255,200,0,0.06);
+  }
+  .tier.gold .band { background: linear-gradient(90deg, #7a5c00, #ffd700, #7a5c00); }
+  .tier.gold .accent { color: #ffd700; }
+  .tier.gold .dot { background: #ffd700; }
+  .tier.gold .tag { background: rgba(255,215,0,0.1); color: #ffd700; border: 1px solid rgba(255,215,0,0.25); }
+
+  .tier.gold .optional-tag {
+    background: rgba(255,215,0,0.06); color: #997a00; border: 1px dashed rgba(255,215,0,0.2);
+  }
+
+  /* TOP BAND */
+  .band { height: 3px; width: 100%; }
+
+  /* TIER HEAD */
+  .tier-head {
+    padding: 30px 28px 22px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .medal { font-size: 32px; display: block; margin-bottom: 10px; }
+  .tier-head h2 { font-size: 28px; font-weight: 900; letter-spacing: -0.5px; }
+  .tier-head .sub { font-size: 12px; font-weight: 500; color: #555; letter-spacing: 1px; text-transform: uppercase; margin-top: 3px; }
+
+  /* PRICE */
+  .price-row {
+    padding: 20px 28px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    display: flex; align-items: baseline; gap: 8px;
+  }
+  .price-num { font-size: 38px; font-weight: 900; letter-spacing: -1.5px; }
+  .price-sub { font-size: 12px; color: #555; }
+
+  /* ITEMS */
+  .items { padding: 22px 20px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+
+  .item {
+    border-radius: 16px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .item.optional {
+    background: rgba(255,255,255,0.01);
+    border: 1px dashed rgba(255,215,0,0.1);
+    opacity: 0.65;
+  }
+
+  .item-icon { width: 56px; height: 56px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+
+  .item-text h3 { font-size: 13px; font-weight: 700; color: #fff; margin-bottom: 3px; }
+  .item-text p { font-size: 11px; color: #666; line-height: 1.4; }
+
+  .tag {
+    display: inline-block; font-size: 10px; font-weight: 600;
+    padding: 2px 8px; border-radius: 10px; margin-top: 5px;
+    letter-spacing: 0.3px;
+  }
+
+  /* INCLUDES */
+  .includes {
+    padding: 0 28px 28px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    margin-top: 8px;
+  }
+  .includes h4 {
+    font-size: 10px; font-weight: 700; letter-spacing: 2px;
+    text-transform: uppercase; color: #444; margin: 18px 0 12px;
+  }
+  .includes ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .includes li { display: flex; align-items: center; gap: 10px; font-size: 12px; color: #bbb; }
+  .dot { width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; }
+
+  /* UNIVERSAL FOOTER NOTE */
+  .univ-note {
+    display: flex; gap: 6px;
+    background: rgba(155,109,255,0.06);
+    border: 1px solid rgba(155,109,255,0.12);
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-top: 16px;
+  }
+  .univ-note span { font-size: 11px; color: #9b6dff; opacity: 0.8; }
+  .univ-note p { font-size: 11px; color: #555; line-height: 1.5; }
+
+  /* BOTTOM SECTION */
+  .bottom { max-width: 1160px; margin: 0 auto; padding: 0 24px 80px; display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+  .info-card { background: #0f0f0f; border: 1px solid #1a1a1a; border-radius: 18px; padding: 22px; }
+  .info-card h4 { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #555; margin-bottom: 10px; }
+  .info-card p { font-size: 13px; color: #888; line-height: 1.65; }
+
+  .footer { text-align: center; padding: 24px; color: #333; font-size: 11px; border-top: 1px solid #111; letter-spacing: 0.5px; }
+
+  /* PRODUCT PHOTOS */
+  .item-icon img {
+    width: 56px; height: 56px; object-fit: contain; border-radius: 10px;
+    background: rgba(255,255,255,0.05); padding: 4px;
+  }
+  .b-item-img {
+    width: 72px; height: 72px; object-fit: contain; border-radius: 10px;
+    background: rgba(255,255,255,0.05); padding: 6px; flex-shrink: 0;
+  }
+  .b-item-inner { display: flex; gap: 12px; align-items: flex-start; }
+  .b-item-content { flex: 1; }
+
+  /* ITEM LINKS */
+  .item-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 10px; font-weight: 700; letter-spacing: 0.3px;
+    margin-top: 6px; text-decoration: none; opacity: 0.7;
+    transition: opacity 0.15s;
+  }
+  .item-link:hover { opacity: 1; text-decoration: underline; }
+  .bronze .item-link { color: #c47c2a; }
+  .silver .item-link { color: #c0c0c0; }
+  .gold .item-link { color: #ffd700; }
+
+  /* TECH BASKETS */
+  .tech-section {
+    max-width: 1160px; margin: 0 auto; padding: 0 24px 60px;
+  }
+  .tech-header {
+    margin-bottom: 28px;
+  }
+  .tech-header .eyebrow { font-size: 10px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: #9b6dff; margin-bottom: 10px; }
+  .tech-header h2 { font-size: 30px; font-weight: 900; letter-spacing: -1px; color: #fff; }
+  .tech-header p { font-size: 13px; color: #555; margin-top: 6px; }
+
+  .tech-baskets { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+
+  .basket {
+    background: #0d0d0d; border: 1px solid #1e1e1e;
+    border-radius: 22px; overflow: hidden;
+  }
+  .basket-head {
+    padding: 22px 22px 16px;
+    border-bottom: 1px solid #1a1a1a;
+  }
+  .basket-icon { font-size: 26px; display: block; margin-bottom: 8px; }
+  .basket-head h3 { font-size: 17px; font-weight: 800; color: #fff; }
+  .basket-head .basket-sub { font-size: 11px; color: #444; margin-top: 3px; }
+  .basket-price { font-size: 20px; font-weight: 900; color: #9b6dff; margin-top: 8px; }
+
+  .basket-items { padding: 16px 22px; display: flex; flex-direction: column; gap: 10px; }
+  .b-item {
+    background: rgba(255,255,255,0.02); border: 1px solid #1e1e1e;
+    border-radius: 12px; padding: 12px 14px;
+  }
+  .b-item-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 3px; }
+  .b-item-name { font-size: 12px; font-weight: 700; color: #ddd; }
+  .b-item-price { font-size: 11px; font-weight: 700; color: #9b6dff; }
+  .b-item-desc { font-size: 11px; color: #555; line-height: 1.4; }
+  .b-item-link { font-size: 10px; font-weight: 600; color: #9b6dff; text-decoration: none; opacity: 0.6; margin-top: 4px; display: inline-block; }
+  .b-item-link:hover { opacity: 1; text-decoration: underline; }
+
+  .basket-align {
+    padding: 14px 22px 20px;
+    border-top: 1px solid #1a1a1a;
+    margin-top: 4px;
+  }
+  .basket-align h4 { font-size: 9px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: #333; margin-bottom: 8px; }
+  .basket-align p { font-size: 11px; color: #555; line-height: 1.5; }
+
+  /* ═══ TRAVEL PACK STYLES ═══ */
+  .travel-section { display: block; }
+
+
+  /* HEADER */
+  .travel-section .travel-header {
+    text-align: center; padding: 60px 20px 40px;
+    background: radial-gradient(ellipse at 50% 0%, #0d1a2e 0%, #080808 65%);
+  }
+  .travel-section .travel-eyebrow { font-size: 10px; font-weight: 800; letter-spacing: 4px; text-transform: uppercase; color: #4fa3ff; margin-bottom: 16px; }
+  .travel-section .travel-header h1 { font-size: 46px; font-weight: 900; letter-spacing: -2px; line-height: 1.05; margin-bottom: 12px; }
+  .travel-section .travel-header h1 em { font-style: normal; background: linear-gradient(135deg, #4fa3ff 0%, #9b6dff 50%, #ff6b9d 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .travel-section .travel-header p { color: #555; font-size: 14px; max-width: 420px; margin: 0 auto; }
+
+  /* MOCKUP WRAPPER */
+  .mockup-outer {
+    max-width: 1100px; margin: 0 auto; padding: 40px 24px 60px;
+  }
+
+  /* THE BAG — full-width hero */
+  .bag-hero {
+    position: relative;
+    background: #0e0e0e;
+    border: 1px solid #1e2a3a;
+    border-radius: 28px;
+    overflow: hidden;
+    margin-bottom: 28px;
+    padding: 36px;
+    display: flex;
+    align-items: center;
+    gap: 36px;
+  }
+  .bag-hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 30% 50%, rgba(79,163,255,0.06) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .bag-img-wrap {
+    flex-shrink: 0;
+    width: 280px; height: 240px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 20px;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid rgba(79,163,255,0.1);
+    overflow: hidden;
+  }
+  .bag-img-wrap img {
+    width: 100%; height: 100%; object-fit: contain; padding: 16px;
+  }
+  .bag-info { flex: 1; }
+  .bag-label { font-size: 9px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: #4fa3ff; margin-bottom: 10px; }
+  .bag-name { font-size: 28px; font-weight: 900; letter-spacing: -0.8px; color: #fff; margin-bottom: 8px; }
+  .bag-desc { font-size: 13px; color: #555; line-height: 1.6; max-width: 380px; margin-bottom: 18px; }
+  .bag-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+  .bag-pill {
+    background: rgba(79,163,255,0.08); border: 1px solid rgba(79,163,255,0.18);
+    border-radius: 20px; padding: 5px 14px; font-size: 11px; font-weight: 600; color: #4fa3ff;
+  }
+  .bag-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    margin-top: 16px; font-size: 11px; font-weight: 700;
+    color: #4fa3ff; text-decoration: none; opacity: 0.7;
+  }
+  .bag-link:hover { opacity: 1; }
+
+  /* "WHAT'S INSIDE" label */
+  .inside-label {
+    display: flex; align-items: center; gap: 14px; margin-bottom: 20px;
+  }
+  .inside-label span { font-size: 10px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: #333; white-space: nowrap; }
+  .inside-label::before, .inside-label::after { content: ''; flex: 1; height: 1px; background: #1a1a1a; }
+
+  /* ITEMS GRID — flat lay */
+  .items-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+
+  .gift-item {
+    background: #0d0d0d;
+    border: 1px solid #1a1a1a;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.2s, transform 0.15s;
+    text-decoration: none;
+  }
+  .gift-item:hover {
+    border-color: #2a3a4a;
+    transform: translateY(-2px);
+  }
+
+  .gift-item-img {
+    width: 100%; aspect-ratio: 1;
+    background: rgba(255,255,255,0.03);
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden; border-bottom: 1px solid #1a1a1a;
+    padding: 20px;
+  }
+  .gift-item-img img {
+    width: 100%; height: 100%; object-fit: contain;
+    transition: transform 0.2s;
+  }
+  .gift-item:hover .gift-item-img img { transform: scale(1.04); }
+
+  .gift-item-body { padding: 16px 18px 18px; flex: 1; display: flex; flex-direction: column; }
+  .gift-item-name { font-size: 13px; font-weight: 700; color: #fff; margin-bottom: 5px; }
+  .gift-item-desc { font-size: 11px; color: #555; line-height: 1.5; flex: 1; }
+  .gift-item-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; }
+  .gift-item-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase;
+    padding: 3px 10px; border-radius: 10px; background: rgba(79,163,255,0.08);
+    color: #4fa3ff; border: 1px solid rgba(79,163,255,0.15);
+  }
+  .gift-item-arrow { font-size: 14px; color: #2a2a2a; }
+  .gift-item:hover .gift-item-arrow { color: #4fa3ff; }
+
+  /* STANLEY — special card (no Tag image) */
+  .stanley-placeholder {
+    background: linear-gradient(135deg, #0c0900 0%, #141000 100%);
+    border-color: rgba(200,160,0,0.2);
+  }
+  .stanley-placeholder .gift-item-img { background: rgba(255,215,0,0.03); }
+  .stanley-placeholder .gift-item-tag { background: rgba(255,215,0,0.08); color: #ffd700; border-color: rgba(255,215,0,0.15); }
+  .stanley-placeholder .gift-item-name { color: #ffd700; }
+
+  /* MULBERRY — special card */
+  .mulberry-card {
+    background: linear-gradient(135deg, #0a0600 0%, #100a00 100%);
+    border-color: rgba(180,120,40,0.2);
+  }
+  .mulberry-card .gift-item-img { background: rgba(180,120,40,0.03); }
+  .mulberry-card .gift-item-tag { background: rgba(180,120,40,0.08); color: #c47c2a; border-color: rgba(180,120,40,0.2); }
+
+  /* TOTAL STRIP */
+  .total-strip {
+    margin-top: 24px;
+    background: #0d0d0d;
+    border: 1px solid #1e1e1e;
+    border-radius: 18px;
+    padding: 20px 28px;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 16px;
+  }
+  .total-left h4 { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #333; margin-bottom: 4px; }
+  .total-left p { font-size: 13px; color: #555; }
+  .total-price { font-size: 32px; font-weight: 900; letter-spacing: -1px; color: #4fa3ff; }
+  .total-price span { font-size: 13px; font-weight: 500; color: #333; margin-left: 6px; }
+
+  /* NOTES */
+  .travel-section .travel-notes { max-width: 1100px; margin: 0 auto; padding: 0 24px 60px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+  .travel-section .note-card { background: #0d0d0d; border: 1px solid #1a1a1a; border-radius: 16px; padding: 20px 22px; }
+  .travel-section .note-card h4 { font-size: 10px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: #333; margin-bottom: 8px; }
+  .travel-section .note-card p { font-size: 12px; color: #555; line-height: 1.6; }
+
+  .travel-section .travel-footer { text-align: center; padding: 20px; color: #222; font-size: 10px; border-top: 1px solid #111; letter-spacing: 0.5px; }
+
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="eyebrow">Pubity Group · Client Gifting Programme 2026</div>
+  <h1>Merch <em>Tier</em><br>Collection</h1>
+  <p>Three tiers designed to reward, retain and build lasting client relationships — from Closed Won to VIP.</p>
+</div>
+
+<!-- UNIVERSAL INCLUSIONS BANNER -->
+<div class="universal-banner">
+  <div class="banner-inner">
+    <div class="banner-label">✦ Every tier includes</div>
+    <div class="banner-items">
+      <div class="banner-pill"><span>🎀</span> Personalised tissue paper</div>
+      <div class="banner-pill"><span>🃏</span> "Thank you for joining this journey with us" — Pubity quote card + QR code</div>
+    </div>
+  </div>
+</div>
+
+<div class="tiers">
+
+  <!-- ═══ BRONZE ═══ -->
+  <div class="tier bronze">
+    <div class="band"></div>
+    <div class="tier-head">
+      <span class="medal">🥉</span>
+      <h2 class="accent">Bronze</h2>
+      <div class="sub">Standard Pack</div>
+    </div>
+    <div class="price-row">
+      <div class="price-num accent">£25–50</div>
+      <div class="price-sub">per client</div>
+    </div>
+
+    <div class="items">
+
+      <!-- Water Bottle -->
+      <div class="item">
+        <div class="item-icon">
+          <img src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/900%20-%20Micro%20Bottle%20with%20Handle/images/1MBWH.webp" alt="Branded Water Bottle">
+        </div>
+        <div class="item-text">
+          <h3>Branded Water Bottle</h3>
+          <p>Insulated stainless steel. Pubity PG logo etched. Matte finish.</p>
+          <span class="tag">500ml · Multiple colours</span>
+          <br><a class="item-link" href="https://totallybranded.co.uk/collections/branded-water-bottles" target="_blank">View supplier ↗</a>
+        </div>
+      </div>
+
+      <!-- Personalised Food + Thank You Note -->
+      <div class="item">
+        <div class="item-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+            <!-- Box -->
+            <rect x="9" y="22" width="34" height="24" rx="4" fill="#a05e1a"/>
+            <rect x="9" y="22" width="34" height="6" rx="3" fill="#c47c2a"/>
+            <!-- Lid flaps -->
+            <path d="M9 22 L26 28 L43 22" stroke="#7a3f0a" stroke-width="1" fill="none"/>
+            <!-- Ribbon vertical -->
+            <rect x="24" y="22" width="4" height="24" rx="1" fill="#7a3f0a" opacity="0.5"/>
+            <!-- Thank you card -->
+            <rect x="13" y="6" width="20" height="15" rx="2" fill="#f5e6c8"/>
+            <line x1="16" y1="12" x2="30" y2="12" stroke="#c47c2a" stroke-width="1.2"/>
+            <line x1="16" y1="15" x2="27" y2="15" stroke="#c47c2a" stroke-width="1" opacity="0.6"/>
+            <text x="14" y="10" font-size="5" fill="#c47c2a" font-weight="700" font-family="Inter">THANK YOU</text>
+            <rect x="31" y="8" width="8" height="8" rx="1" fill="#c47c2a" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="item-text">
+          <h3>Personalised Snack Box</h3>
+          <p>Curated snacks + handwritten thank you note. Client name personalised.</p>
+          <span class="tag">✦ Personalised</span>
+          <br><a class="item-link" href="https://www.notonthehighstreet.com/gifts/food-gifts/personalised-hampers" target="_blank">View supplier ↗</a>
+        </div>
+      </div>
+
+      <!-- Phone Charger -->
+      <div class="item">
+        <div class="item-icon">
+          <img src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/919%20-%20USB-C%20Plug%20Charger%20with%20Retractable%20USB-C%20Cable/images/2UCCWRUC.webp" alt="Branded Phone Charger">
+        </div>
+        <div class="item-text">
+          <h3>Branded Phone Charger</h3>
+          <p>USB-C & Lightning compatible. Pubity PG logo. Compact travel size.</p>
+          <span class="tag">20W fast charge</span>
+          <br><a class="item-link" href="https://promo.tagbrandedmerch.com/product/light-up-charger-zp0049" target="_blank">View on Tag Branded ↗</a>
+        </div>
+      </div>
+
+      <!-- Tote with QR Code -->
+      <div class="item">
+        <div class="item-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+            <!-- Tote bag -->
+            <path d="M10 19 Q10 15 14 15 L38 15 Q42 15 42 19 L44 45 Q44 49 40 49 L12 49 Q8 49 8 45Z" fill="#a05e1a"/>
+            <path d="M10 19 Q10 15 14 15 L38 15 Q42 15 42 19 L43 28 Q26 24 9 28Z" fill="#c47c2a" opacity="0.5"/>
+            <!-- Handles -->
+            <path d="M17 15 Q17 7 26 7 Q35 7 35 15" stroke="#c47c2a" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- QR code mockup -->
+            <rect x="18" y="27" width="16" height="16" rx="2" fill="rgba(255,255,255,0.08)" stroke="#c47c2a" stroke-width="0.5" opacity="0.6"/>
+            <rect x="20" y="29" width="4" height="4" rx="0.5" fill="#c47c2a" opacity="0.7"/>
+            <rect x="28" y="29" width="4" height="4" rx="0.5" fill="#c47c2a" opacity="0.7"/>
+            <rect x="20" y="37" width="4" height="4" rx="0.5" fill="#c47c2a" opacity="0.7"/>
+            <rect x="24" y="32" width="2" height="2" fill="#c47c2a" opacity="0.5"/>
+            <rect x="28" y="34" width="4" height="2" fill="#c47c2a" opacity="0.5"/>
+            <rect x="26" y="38" width="6" height="2" fill="#c47c2a" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="item-text">
+          <h3>QR Tote Bag</h3>
+          <p>Premium canvas with scannable QR code linking to all Pubity platforms.</p>
+          <span class="tag">QR → All Pubity links</span>
+          <br><a class="item-link" href="https://tagbrandedmerch.com" target="_blank">View on Tag Branded ↗</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="includes">
+      <h4>What's included</h4>
+      <ul>
+        <li><span class="dot"></span>1× Branded water bottle</li>
+        <li><span class="dot"></span>1× Personalised snack box + thank you note</li>
+        <li><span class="dot"></span>1× Branded phone charger</li>
+        <li><span class="dot"></span>1× QR code tote bag</li>
+        <li><span class="dot"></span>Personalised tissue paper</li>
+        <li><span class="dot"></span>Pubity quote card + QR code</li>
+      </ul>
+      <div class="univ-note">
+        <span>🃏</span>
+        <p>"Thank you for joining this journey with us." — Branded Pubity card with QR code linking to all Pubity Group platforms.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ SILVER ═══ -->
+  <div class="tier silver">
+    <div class="band"></div>
+    <div class="tier-head">
+      <span class="medal">🥈</span>
+      <h2 class="accent">Silver</h2>
+      <div class="sub">Growth Pack · Most Popular</div>
+    </div>
+    <div class="price-row">
+      <div class="price-num accent">£75–120</div>
+      <div class="price-sub">per client</div>
+    </div>
+
+    <div class="items">
+
+      <!-- Stanley -->
+      <div class="item">
+        <div class="item-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+            <rect x="18" y="5" width="16" height="4" rx="2" fill="#888"/>
+            <rect x="16" y="9" width="20" height="34" rx="8" fill="url(#sg)"/>
+            <defs>
+              <linearGradient id="sg" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#777"/>
+                <stop offset="45%" stop-color="#d8d8d8"/>
+                <stop offset="100%" stop-color="#888"/>
+              </linearGradient>
+            </defs>
+            <rect x="20" y="20" width="12" height="12" rx="3" fill="rgba(0,0,0,0.18)"/>
+            <text x="22" y="29" font-size="7" fill="white" font-weight="800" font-family="Inter">PG</text>
+            <rect x="16" y="40" width="20" height="3" rx="1.5" fill="#777"/>
+            <path d="M36 25 Q41 25 41 31 Q41 37 36 37" stroke="#aaa" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="item-text">
+          <h3>Stanley Quencher 40oz</h3>
+          <p>Laser-engraved Pubity logo. Matte finish. Multiple colourways available.</p>
+          <span class="tag">Choose colour</span>
+          <br><a class="item-link" href="https://www.stanley1913.com/collections/adventure-quencher-travel-tumblers" target="_blank">View on Stanley ↗</a>
+        </div>
+      </div>
+
+      <!-- Travel Bag -->
+      <div class="item">
+        <div class="item-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+            <!-- Main bag body -->
+            <rect x="6" y="16" width="40" height="28" rx="8" fill="url(#tbg)"/>
+            <defs>
+              <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#c0c0c0"/>
+                <stop offset="100%" stop-color="#888"/>
+              </linearGradient>
+            </defs>
+            <!-- Handle -->
+            <path d="M18 16 Q18 10 26 10 Q34 10 34 16" stroke="#aaa" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- Wheels -->
+            <circle cx="14" cy="44" r="3" fill="#666"/>
+            <circle cx="38" cy="44" r="3" fill="#666"/>
+            <!-- Zip line -->
+            <line x1="6" y1="28" x2="46" y2="28" stroke="#999" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <!-- Pull tab -->
+            <rect x="23" y="26" width="6" height="4" rx="2" fill="#777"/>
+            <!-- PG Logo panel -->
+            <rect x="16" y="31" width="20" height="10" rx="3" fill="rgba(0,0,0,0.18)"/>
+            <text x="19" y="39" font-size="8" fill="white" font-weight="800" font-family="Inter">PG</text>
+            <!-- Side pocket -->
+            <rect x="6" y="30" width="4" height="10" rx="2" fill="#999" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="item-text">
+          <h3>Carry-On Travel Bag</h3>
+          <p>Sleek cabin-ready roller. Embroidered PG logo. Cabin luggage approved.</p>
+          <span class="tag">Black · Navy · Slate</span>
+          <br><a class="item-link" href="https://tagbrandedmerch.com" target="_blank">View on Tag Branded ↗</a>
+        </div>
+      </div>
+
+      <!-- Duffel Bag -->
+      <div class="item">
+        <div class="item-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+            <rect x="8" y="18" width="36" height="24" rx="9" fill="url(#dg2)"/>
+            <defs>
+              <linearGradient id="dg2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#c0c0c0"/>
+                <stop offset="100%" stop-color="#888"/>
+              </linearGradient>
+            </defs>
+            <rect x="19" y="12" width="14" height="7" rx="3.5" fill="#777"/>
+            <line x1="8" y1="28" x2="44" y2="28" stroke="#666" stroke-width="1"/>
+            <!-- Zip pull -->
+            <rect x="24" y="26" width="4" height="4" rx="1" fill="#999"/>
+            <rect x="19" y="24" width="14" height="9" rx="2" fill="rgba(0,0,0,0.18)"/>
+            <text x="21" y="31" font-size="6" fill="white" font-weight="800" font-family="Inter">PG</text>
+            <path d="M8 30 Q3 30 3 36 Q3 42 8 42" stroke="#999" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M44 30 Q49 30 49 36 Q49 42 44 42" stroke="#999" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <!-- Quality detail stitching -->
+            <line x1="8" y1="18" x2="8" y2="42" stroke="#aaa" stroke-width="0.5" opacity="0.4"/>
+            <line x1="44" y1="18" x2="44" y2="42" stroke="#aaa" stroke-width="0.5" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="item-text">
+          <h3>Premium Duffel Bag</h3>
+          <p>High-quality canvas + leather trim. Embroidered logo patch. Weekend ready.</p>
+          <span class="tag">Black · Slate · Forest</span>
+          <br><a class="item-link" href="https://tagbrandedmerch.com" target="_blank">View on Tag Branded ↗</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="includes">
+      <h4>What's included</h4>
+      <ul>
+        <li><span class="dot"></span>1× Stanley Quencher (40oz, laser-engraved)</li>
+        <li><span class="dot"></span>1× Carry-on travel bag (embroidered logo)</li>
+        <li><span class="dot"></span>1× Premium duffel bag</li>
+        <li><span class="dot"></span>Personalised tissue paper</li>
+        <li><span class="dot"></span>Pubity quote card + QR code</li>
+        <li><span class="dot"></span>Branded ribbon + sticker seal</li>
+      </ul>
+      <div class="univ-note">
+        <span>🃏</span>
+        <p>"Thank you for joining this journey with us." — Branded Pubity card with QR code linking to all Pubity Group platforms.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ GOLD ═══ -->
+  <div class="tier gold">
+    <div class="band"></div>
+    <div class="tier-head">
+      <span class="medal">🥇</span>
+      <h2 class="accent">Gold</h2>
+      <div class="sub">VIP Premium Pack</div>
+    </div>
+    <div class="price-row">
+      <div class="price-num accent">£200–300</div>
+      <div class="price-sub">per client</div>
+    </div>
+
+    <div class="items">
+
+      <!-- Stanley Gold -->
+      <div class="item">
+        <div class="item-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+            <rect x="18" y="5" width="16" height="4" rx="2" fill="#b8960a"/>
+            <rect x="16" y="9" width="20" height="34" rx="8" fill="url(#gg)"/>
+            <defs>
+              <linearGradient id="gg" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#7a5c00"/>
+                <stop offset="45%" stop-color="#ffd700"/>
+                <stop offset="100%" stop-color="#b8960a"/>
+              </linearGradient>
+            </defs>
+            <rect x="20" y="20" width="12" height="12" rx="3" fill="rgba(0,0,0,0.22)"/>
+            <text x="22" y="29" font-size="7" fill="white" font-weight="800" font-family="Inter">PG</text>
+            <rect x="16" y="40" width="20" height="3" rx="1.5" fill="#b8960a"/>
+            <path d="M36 25 Q41 25 41 31 Q41 37 36 37" stroke="#ffd700" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="item-text">
+          <h3>Stanley Quencher — Gold Edition</h3>
+          <p>40oz matte gold. Personalised laser-engraved client name + dual Pubity logo.</p>
+          <span class="tag">✦ Personalised</span>
+          <br><a class="item-link" href="https://www.stanley1913.com/products/quencher-luxe-h2-0-flowstate-tumbler-40-oz" target="_blank">View on Stanley ↗</a>
+        </div>
+      </div>
+
+      <!-- Mulberry Leather Notebook -->
+      <div class="item">
+        <div class="item-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+            <rect x="10" y="6" width="30" height="40" rx="3" fill="url(#nbg)"/>
+            <defs>
+              <linearGradient id="nbg" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#2a1a04"/>
+                <stop offset="60%" stop-color="#5c3a12"/>
+                <stop offset="100%" stop-color="#3d2508"/>
+              </linearGradient>
+            </defs>
+            <rect x="10" y="6" width="4" height="40" rx="2" fill="#1a0e02"/>
+            <line x1="17" y1="18" x2="36" y2="18" stroke="rgba(255,215,0,0.3)" stroke-width="0.8"/>
+            <line x1="17" y1="24" x2="36" y2="24" stroke="rgba(255,215,0,0.3)" stroke-width="0.8"/>
+            <line x1="17" y1="30" x2="36" y2="30" stroke="rgba(255,215,0,0.3)" stroke-width="0.8"/>
+            <line x1="17" y1="36" x2="36" y2="36" stroke="rgba(255,215,0,0.3)" stroke-width="0.8"/>
+            <text x="17" y="14" font-size="6" fill="#ffd700" font-weight="700" font-family="Inter" opacity="0.8">PUBITY</text>
+            <rect x="38" y="6" width="2" height="40" rx="1" fill="#ffd700" opacity="0.15"/>
+          </svg>
+        </div>
+        <div class="item-text">
+          <h3>Mulberry Leather Notebook</h3>
+          <p>Full-grain leather. Gold foil Pubity emboss. A5 ruled. Signature gift box packaging.</p>
+          <span class="tag">✦ Gold foil emboss</span>
+          <br><a class="item-link" href="https://www.mulberry.com/gb/shop/home/leather-notebook-mulberry-green-small-classic-grain" target="_blank">View on Mulberry ↗</a>
+        </div>
+      </div>
+
+      <!-- AI Smart Pen -->
+      <div class="item">
+        <div class="item-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+            <rect x="23" y="5" width="6" height="38" rx="3" fill="url(#pg)"/>
+            <defs>
+              <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffd700"/>
+                <stop offset="30%" stop-color="#b8960a"/>
+                <stop offset="100%" stop-color="#5c3a00"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="26" cy="46" rx="3" ry="2" fill="#ffd700" opacity="0.6"/>
+            <rect x="24" y="10" width="4" height="8" rx="1" fill="rgba(0,0,0,0.2)"/>
+            <circle cx="26" cy="7" r="2" fill="#ffd700"/>
+            <path d="M31 14 Q36 14 36 20 Q36 26 31 26" stroke="#ffd700" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/>
+            <path d="M33 17 Q37 17 37 22 Q37 27 33 27" stroke="#ffd700" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="item-text">
+          <h3>AI Smart Pen</h3>
+          <p>Digitises handwritten notes in real time. Pairs with Mulberry notebook. Gold edition.</p>
+          <span class="tag">✦ Tech gift</span>
+          <br><a class="item-link" href="https://neosmartpen.com/product-n2/" target="_blank">View on Neo Smartpen ↗</a>
+        </div>
+      </div>
+
+      <!-- Luxury Candle -->
+      <div class="item">
+        <div class="item-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+            <!-- Flame -->
+            <path d="M26 4 Q29 8 28 12 Q30 9 31 12 Q32 16 26 18 Q20 16 21 12 Q22 9 24 12 Q23 8 26 4Z" fill="url(#flame)"/>
+            <defs>
+              <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fff7c0"/>
+                <stop offset="50%" stop-color="#ffd700"/>
+                <stop offset="100%" stop-color="#ff8c00"/>
+              </linearGradient>
+              <linearGradient id="candle" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#7a5c00"/>
+                <stop offset="45%" stop-color="#ffd700"/>
+                <stop offset="100%" stop-color="#b8960a"/>
+              </linearGradient>
+            </defs>
+            <!-- Wick -->
+            <line x1="26" y1="18" x2="26" y2="22" stroke="#333" stroke-width="1.5"/>
+            <!-- Jar -->
+            <path d="M14 22 Q12 24 12 26 L12 44 Q12 48 26 48 Q40 48 40 44 L40 26 Q40 24 38 22Z" fill="url(#candle)"/>
+            <!-- Wax surface -->
+            <ellipse cx="26" cy="22" rx="12" ry="3" fill="#ffd700" opacity="0.6"/>
+            <!-- Label -->
+            <rect x="16" y="30" width="20" height="12" rx="3" fill="rgba(0,0,0,0.25)"/>
+            <text x="19" y="39" font-size="7" fill="#ffd700" font-weight="800" font-family="Inter">PUBITY</text>
+            <!-- Lid rim -->
+            <rect x="12" y="44" width="28" height="3" rx="1.5" fill="#b8960a" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="item-text">
+          <h3>Luxury Scented Candle</h3>
+          <p>Premium fragrance house. Gold Pubity embossed lid. 50+ hour burn time.</p>
+          <span class="tag">✦ Luxury gifting</span>
+          <br><a class="item-link" href="https://www.jomalone.co.uk/home/candles" target="_blank">View on Jo Malone ↗</a>
+        </div>
+      </div>
+
+      <!-- Hoodie — Optional / Future -->
+      <div class="item optional">
+        <div class="item-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" opacity="0.5">
+            <path d="M12 18 Q8 20 6 28 L8 46 L44 46 L46 28 Q44 20 40 18 Q35 13 26 13 Q17 13 12 18Z" fill="#7a5c00"/>
+            <path d="M19 16 Q19 10 26 9 Q33 10 33 16" fill="#5c3a00"/>
+            <rect x="21" y="28" width="10" height="9" rx="2" fill="rgba(0,0,0,0.2)"/>
+            <text x="23" y="35" font-size="6" fill="#ffd700" font-weight="800" font-family="Inter">PG</text>
+          </svg>
+        </div>
+        <div class="item-text">
+          <h3 style="color:#555;">Embroidered Hoodie</h3>
+          <p style="color:#444;">Gold embroidered chest logo. Heavyweight cotton.</p>
+          <span class="tag optional-tag">🔜 Coming soon · Optional add-on</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="includes">
+      <h4>What's included</h4>
+      <ul>
+        <li><span class="dot"></span>1× Gold Stanley Quencher (personalised)</li>
+        <li><span class="dot"></span>1× Mulberry leather notebook (gold foil)</li>
+        <li><span class="dot"></span>1× AI smart pen (gold edition)</li>
+        <li><span class="dot"></span>1× Luxury scented candle</li>
+        <li><span class="dot"></span>Personalised tissue paper</li>
+        <li><span class="dot"></span>Pubity quote card + QR code</li>
+        <li><span class="dot"></span>Luxury gift box + gold ribbon</li>
+      </ul>
+      <div class="univ-note">
+        <span>🃏</span>
+        <p>"Thank you for joining this journey with us." — Branded Pubity card with QR code linking to all Pubity Group platforms.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- BOTTOM INFO -->
+<div class="bottom">
+  <div class="info-card">
+    <h4>🎯 Tier Allocation</h4>
+    <p>Bronze = standard Closed Won clients. Silver = repeat or growing accounts. Gold = VIP and strategic relationships. Tier assigned by Rachel, approved by Seb.</p>
+  </div>
+  <div class="info-card">
+    <h4>📦 Fulfilment & Deadlines</h4>
+    <p>All orders dispatched within 5 working days. Personalisation (engraving, embossing, foil) adds 2–3 days. Q1 deadline: all gifts out by first week of April.</p>
+  </div>
+  <div class="info-card">
+    <h4>✏️ Branding Standards</h4>
+    <p>All items use Pubity wordmark or PG monogram. Gold tier includes client name engraving. All tiers include personalised tissue paper, branded ribbon, and Pubity quote QR card.</p>
+  </div>
+</div>
+
+<!-- ═══ TECH BASKETS (from Tag Branded Merch) ═══ -->
+<div class="tech-section">
+  <div class="tech-header">
+    <div class="eyebrow">⚡ From Tag Branded Merch · Technology Category · 1,129 items</div>
+    <h2>Tech Gift Baskets</h2>
+    <p>Three tech-led bundles built from Tag Branded Merch's full catalogue — all customisable with the Pubity logo.</p>
+  </div>
+
+  <div class="tech-baskets">
+
+    <!-- BASKET 1: STAY CHARGED -->
+    <div class="basket">
+      <div class="basket-head">
+        <span class="basket-icon">🔋</span>
+        <h3>Stay Charged Pack</h3>
+        <div class="basket-sub">For the always-on client · Budget tier</div>
+        <div class="basket-price">~£35–55</div>
+      </div>
+      <div class="basket-items">
+        <div class="b-item">
+          <div class="b-item-inner">
+            <img class="b-item-img" src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/737%20-%20PocketPower%204,000mAh%20Flat%20Metal%20Power%20Bank/images/1PP4FMPB.webp" alt="Power Bank">
+            <div class="b-item-content">
+              <div class="b-item-top"><span class="b-item-name">Flat Metal Power Bank (4,000mAh)</span><span class="b-item-price">From £7.43</span></div>
+              <div class="b-item-desc">Slim aluminium body. USB-C & USB-A. Pubity logo engraved. From £7.43/unit.</div>
+              <a class="b-item-link" href="https://promo.tagbrandedmerch.com/product/4000mah-flat-metal-power-bank-4fmpb" target="_blank">promo.tagbrandedmerch.com ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="b-item">
+          <div class="b-item-inner">
+            <img class="b-item-img" src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/919%20-%20USB-C%20Plug%20Charger%20with%20Retractable%20USB-C%20Cable/images/2UCCWRUC.webp" alt="USB-C Charger">
+            <div class="b-item-content">
+              <div class="b-item-top"><span class="b-item-name">USB-C Plug Charger + Retractable Cable</span><span class="b-item-price">~£9</span></div>
+              <div class="b-item-desc">Retractable cable built-in. Compact plug. Pubity logo printed.</div>
+              <a class="b-item-link" href="https://promo.tagbrandedmerch.com/product/usb-c-plug-charger-with-retractable-usb-c-cable-uccwruc" target="_blank">promo.tagbrandedmerch.com ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="b-item">
+          <div class="b-item-inner">
+            <img class="b-item-img" src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/914%20-%20MagSafe%20Card%20Wallet%20with%20Phone%20Stand/images/1MSCAWPS.webp" alt="MagSafe Card Wallet">
+            <div class="b-item-content">
+              <div class="b-item-top"><span class="b-item-name">MagSafe Card Wallet + Phone Stand</span><span class="b-item-price">~£11</span></div>
+              <div class="b-item-desc">Magnetic snap wallet that doubles as a phone stand. Logo printed.</div>
+              <a class="b-item-link" href="https://promo.tagbrandedmerch.com/product/magsafe-card-wallet-with-phone-stand-mscawps" target="_blank">promo.tagbrandedmerch.com ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="basket-align">
+        <h4>Why it works for Pubity clients</h4>
+        <p>Every client we work with is running digital campaigns 24/7. Charging solutions are practical, used daily, and keep the Pubity brand front of desk — not in a drawer.</p>
+      </div>
+    </div>
+
+    <!-- BASKET 2: CONNECTED PACK -->
+    <div class="basket">
+      <div class="basket-head">
+        <span class="basket-icon">📡</span>
+        <h3>Connected Pack</h3>
+        <div class="basket-sub">For the social + media buyer · Mid tier</div>
+        <div class="basket-price">~£60–90</div>
+      </div>
+      <div class="basket-items">
+        <div class="b-item">
+          <div class="b-item-inner">
+            <img class="b-item-img" src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/929%20-%20Woven%20Multi-Cable%20with%20Apple%20Watch%20Charger/images/1WMCAWCPrinted.webp" alt="Multi Cable">
+            <div class="b-item-content">
+              <div class="b-item-top"><span class="b-item-name">Woven Multi-Cable + Apple Watch Charger</span><span class="b-item-price">From £5.40</span></div>
+              <div class="b-item-desc">All-in-one cable: USB-C, Lightning, Apple Watch. Pubity logo woven in.</div>
+              <a class="b-item-link" href="https://promo.tagbrandedmerch.com/product/woven-multi-cable-with-apple-watch-charger-wmcawc" target="_blank">promo.tagbrandedmerch.com ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="b-item">
+          <div class="b-item-inner">
+            <img class="b-item-img" src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/893%20-%20AI%20Language%20Translator%20Earphones/images/1AILTE.webp" alt="AI Earphones">
+            <div class="b-item-content">
+              <div class="b-item-top"><span class="b-item-name">AI Language Translator Earphones</span><span class="b-item-price">~£20</span></div>
+              <div class="b-item-desc">Real-time translation. Perfect for international clients + Cannes. Very Pubity.</div>
+              <a class="b-item-link" href="https://promo.tagbrandedmerch.com/product/ai-language-translator-earphones-ailte" target="_blank">promo.tagbrandedmerch.com ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="b-item">
+          <div class="b-item-inner">
+            <img class="b-item-img" src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/914%20-%20MagSafe%20Card%20Wallet%20with%20Phone%20Stand/images/1MSCAWPS.webp" alt="MagSafe Wallet">
+            <div class="b-item-content">
+              <div class="b-item-top"><span class="b-item-name">MagSafe Card Wallet + Phone Stand</span><span class="b-item-price">~£11</span></div>
+              <div class="b-item-desc">Magnetic snap wallet that doubles as a desk phone stand. Logo printed.</div>
+              <a class="b-item-link" href="https://promo.tagbrandedmerch.com/product/magsafe-card-wallet-with-phone-stand-mscawps" target="_blank">promo.tagbrandedmerch.com ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="basket-align">
+        <h4>Why it works for Pubity clients</h4>
+        <p>Media buyers and brand managers live on their devices. A speaker on the desk + MagSafe charger is a gift that gets noticed. The bamboo finish adds a premium, considered feel that matches Pubity's brand energy.</p>
+      </div>
+    </div>
+
+    <!-- BASKET 3: ECO TECH PACK -->
+    <div class="basket">
+      <div class="basket-head">
+        <span class="basket-icon">🌿</span>
+        <h3>Eco Tech Pack</h3>
+        <div class="basket-sub">For the sustainability-led client · Premium tier</div>
+        <div class="basket-price">~£80–120</div>
+      </div>
+      <div class="basket-items">
+        <div class="b-item">
+          <div class="b-item-inner">
+            <img class="b-item-img" src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/737%20-%20PocketPower%204,000mAh%20Flat%20Metal%20Power%20Bank/images/1PP4FMPB.webp" alt="Premium Power Bank">
+            <div class="b-item-content">
+              <div class="b-item-top"><span class="b-item-name">Premium Flat Metal Power Bank</span><span class="b-item-price">From £7.43</span></div>
+              <div class="b-item-desc">Sleek aluminium design. Fast charge. Engraved Pubity logo. Top-tier finish.</div>
+              <a class="b-item-link" href="https://promo.tagbrandedmerch.com/product/4000mah-flat-metal-power-bank-4fmpb" target="_blank">promo.tagbrandedmerch.com ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="b-item">
+          <div class="b-item-inner">
+            <img class="b-item-img" src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/923%20-%20Bamboo%20%20%20Cork%20Bluetooth%20Speaker/images/BACBS1.webp" alt="Bamboo Speaker">
+            <div class="b-item-content">
+              <div class="b-item-top"><span class="b-item-name">Bamboo & Cork Bluetooth Speaker</span><span class="b-item-price">From £6.57</span></div>
+              <div class="b-item-desc">Natural materials. Wireless BT. Eco-premium finish. Pubity branded.</div>
+              <a class="b-item-link" href="https://promo.tagbrandedmerch.com/product/bamboo-cork-bluetooth-speaker-bacbs" target="_blank">promo.tagbrandedmerch.com ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="b-item">
+          <div class="b-item-inner">
+            <img class="b-item-img" src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/890%20-%20MFi%20Certified%20Bluetooth%20Tracker/images/3MFICBT.webp" alt="Apple Tracker">
+            <div class="b-item-content">
+              <div class="b-item-top"><span class="b-item-name">MFi Apple Bluetooth Tracker</span><span class="b-item-price">From £3.87</span></div>
+              <div class="b-item-desc">Find My certified. Never lose bags/keys. Great techy finishing gift.</div>
+              <a class="b-item-link" href="https://promo.tagbrandedmerch.com/product/mfi-certified-apple-bluetooth-tracker-mficabt" target="_blank">promo.tagbrandedmerch.com ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="b-item">
+          <div class="b-item-inner">
+            <img class="b-item-img" src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/893%20-%20AI%20Language%20Translator%20Earphones/images/1AILTE.webp" alt="AI Earphones">
+            <div class="b-item-content">
+              <div class="b-item-top"><span class="b-item-name">AI Language Translator Earphones</span><span class="b-item-price">~£20</span></div>
+              <div class="b-item-desc">Real-time translation. Perfect for global media clients. Very Pubity.</div>
+              <a class="b-item-link" href="https://promo.tagbrandedmerch.com/product/ai-language-translator-earphones-ailte" target="_blank">promo.tagbrandedmerch.com ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="basket-align">
+        <h4>Why it works for Pubity clients</h4>
+        <p>Pubity's audience-first approach resonates with brands that care about their image. This pack signals that Pubity thinks ahead — great for sustainability-led clients like fashion, FMCG, or purpose-driven brands.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Browse link -->
+  <div style="text-align:center;margin-top:24px;">
+    <a href="https://promo.tagbrandedmerch.com/category/technology" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:rgba(155,109,255,0.08);border:1px solid rgba(155,109,255,0.2);border-radius:20px;padding:10px 20px;color:#9b6dff;font-size:12px;font-weight:700;text-decoration:none;letter-spacing:0.3px;">
+      ⚡ Browse all 1,129 tech products on Tag Branded Merch ↗
+    </a>
+  </div>
+</div>
+
+<!-- TAG TEAM SUPPLIER SECTION -->
+<div style="max-width:1160px;margin:0 auto;padding:0 24px 60px;">
+  <div style="background:#0f0f0f;border:1px solid #1e1e1e;border-radius:20px;padding:36px 40px;">
+    <div style="font-size:10px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:#555;margin-bottom:20px;">🏷️ Merch Supplier · Tag Team</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+
+      <a href="https://tagbrandedmerch.com" target="_blank" style="text-decoration:none;background:#131313;border:1px solid #252525;border-radius:14px;padding:20px 22px;display:flex;align-items:center;gap:16px;transition:border-color 0.2s;" onmouseover="this.style.borderColor='#9b6dff'" onmouseout="this.style.borderColor='#252525'">
+        <div style="font-size:28px;">🛍️</div>
+        <div>
+          <div style="font-size:13px;font-weight:700;color:#fff;margin-bottom:4px;">Tag Branded Merchandise</div>
+          <div style="font-size:11px;color:#555;margin-bottom:8px;">UK supplier · Screen printing, embroidery, engraving · Est. 2015</div>
+          <div style="font-size:11px;color:#9b6dff;font-weight:600;">tagbrandedmerch.com ↗</div>
+        </div>
+      </a>
+
+      <a href="https://promo.tagbrandedmerch.com" target="_blank" style="text-decoration:none;background:#131313;border:1px solid #252525;border-radius:14px;padding:20px 22px;display:flex;align-items:center;gap:16px;transition:border-color 0.2s;" onmouseover="this.style.borderColor='#9b6dff'" onmouseout="this.style.borderColor='#252525'">
+        <div style="font-size:28px;">🎁</div>
+        <div>
+          <div style="font-size:13px;font-weight:700;color:#fff;margin-bottom:4px;">Tag Promo Store</div>
+          <div style="font-size:11px;color:#555;margin-bottom:8px;">Browse full product catalogue · Custom branded gifting</div>
+          <div style="font-size:11px;color:#9b6dff;font-weight:600;">promo.tagbrandedmerch.com ↗</div>
+        </div>
+      </a>
+
+    </div>
+    <div style="margin-top:16px;padding:14px 18px;background:#0a0a0a;border-radius:10px;border:1px dashed #1e1e1e;text-align:center;">
+      <span style="font-size:11px;color:#444;">📸 Add Tag Team product images above once confirmed — drop screenshots or send the direct product page URLs to Rachel</span>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  PUBITY GROUP &nbsp;·&nbsp; CLIENT GIFTING TIERS 2026 &nbsp;·&nbsp; PREPARED BY RACHEL BARNETT, SALES ACCOUNT MANAGER &nbsp;·&nbsp; FOR INTERNAL USE
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<div style="max-width:1160px;margin:0 auto;padding:20px 24px;">
+  <div style="border-top:1px solid #1a1a1a;padding-top:60px;margin-top:20px;">
+    <div style="text-align:center;margin-bottom:50px;">
+      <div style="font-size:9px;font-weight:800;letter-spacing:4px;text-transform:uppercase;color:#4fa3ff;margin-bottom:12px;">✈️ Pubity Group · Premium Gifting · Travel Edition</div>
+      <div style="font-size:38px;font-weight:900;letter-spacing:-1.5px;color:#fff;margin-bottom:10px;">The <span style="background:linear-gradient(135deg,#4fa3ff,#9b6dff,#ff6b9d);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Travel Gift Pack</span></div>
+      <div style="font-size:14px;color:#444;max-width:420px;margin:0 auto;">Everything a VIP client needs from London to Cannes — packed into one premium branded bag.</div>
+    </div>
+  </div>
+</div>
+
+<div class="travel-section">
+
+
+
+
+<div class="mockup-outer">
+
+  <!-- THE BAG -->
+  <div class="bag-hero">
+    <div class="bag-img-wrap">
+      <img src="https://pinpoint-production-bucket.s3.amazonaws.com/externalsupplierwebp/xindao/p762025/P762025B13f8b42e55c944dd0852af38ee9b7a820.webp" alt="RPET Weekend Duffel">
+    </div>
+    <div class="bag-info">
+      <div class="bag-label">📦 The Container</div>
+      <div class="bag-name">RPET Weekend Duffel</div>
+      <div class="bag-desc">Sustainable weekend bag made from recycled PET. Roomy main compartment, mesh pockets, pen loops. Saves 27 litres of water + reuses 45 plastic bottles per bag. Embroidered Pubity logo.</div>
+      <div class="bag-pills">
+        <span class="bag-pill">♻️ Eco AWARE™ certified</span>
+        <span class="bag-pill">✦ Embroidered logo</span>
+        <span class="bag-pill">✈️ Cabin size</span>
+      </div>
+      <a class="bag-link" href="https://promo.tagbrandedmerch.com/product/impact-aware-rpet-weekend-duffel-p76202" target="_blank">View on Tag Branded Merch ↗</a>
+    </div>
+  </div>
+
+  <!-- WHAT'S INSIDE -->
+  <div class="inside-label">
+    <span>What's packed inside</span>
+  </div>
+
+  <div class="items-grid">
+
+    <!-- Stanley -->
+    <a class="gift-item stanley-placeholder" href="https://www.stanley1913.com/collections/adventure-quencher-travel-tumblers" target="_blank">
+      <div class="gift-item-img">
+        <svg width="100" height="100" viewBox="0 0 100 100" fill="none">
+          <rect x="34" y="8" width="32" height="8" rx="4" fill="#b8960a"/>
+          <rect x="30" y="16" width="40" height="66" rx="16" fill="url(#sgold)"/>
+          <defs>
+            <linearGradient id="sgold" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#7a5c00"/>
+              <stop offset="45%" stop-color="#ffd700"/>
+              <stop offset="100%" stop-color="#b8960a"/>
+            </linearGradient>
+          </defs>
+          <rect x="37" y="40" width="26" height="22" rx="6" fill="rgba(0,0,0,0.2)"/>
+          <text x="42" y="56" font-size="12" fill="white" font-weight="800" font-family="Inter">PG</text>
+          <rect x="30" y="78" width="40" height="6" rx="3" fill="#b8960a"/>
+          <path d="M70 48 Q82 48 82 60 Q82 72 70 72" stroke="#ffd700" stroke-width="4" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="gift-item-body">
+        <div class="gift-item-name">Stanley Quencher 40oz</div>
+        <div class="gift-item-desc">Gold edition. Personalised laser-engraved client name. Keeps drinks cold 24hrs.</div>
+        <div class="gift-item-footer">
+          <span class="gift-item-tag">✦ Personalised</span>
+          <span class="gift-item-arrow">↗</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- Neck Pillow -->
+    <a class="gift-item" href="https://promo.tagbrandedmerch.com/product/travelconfort-mo7265" target="_blank">
+      <div class="gift-item-img">
+        <img src="https://pinpoint-production-bucket.s3.amazonaws.com/external_supplier_webp/mo7265-07.webp" alt="Travel Neck Pillow">
+      </div>
+      <div class="gift-item-body">
+        <div class="gift-item-name">Travel Neck Pillow</div>
+        <div class="gift-item-desc">Inflatable comfort pillow in velvet pouch. Perfect for long-haul flights + trains.</div>
+        <div class="gift-item-footer">
+          <span class="gift-item-tag">✈️ Travel comfort</span>
+          <span class="gift-item-arrow">↗</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- AI Translator Earphones -->
+    <a class="gift-item" href="https://promo.tagbrandedmerch.com/product/ai-language-translator-earphones-ailte" target="_blank">
+      <div class="gift-item-img">
+        <img src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/893%20-%20AI%20Language%20Translator%20Earphones/images/1AILTE.webp" alt="AI Language Translator Earphones">
+      </div>
+      <div class="gift-item-body">
+        <div class="gift-item-name">AI Language Translator Earphones</div>
+        <div class="gift-item-desc">Real-time translation in your ear. Perfect for Cannes, global meetings, international clients.</div>
+        <div class="gift-item-footer">
+          <span class="gift-item-tag">🌍 Global clients</span>
+          <span class="gift-item-arrow">↗</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- Mulberry Notebook + AI Pen -->
+    <a class="gift-item mulberry-card" href="https://www.mulberry.com/gb/shop/home/leather-notebook-mulberry-green-small-classic-grain" target="_blank">
+      <div class="gift-item-img">
+        <svg width="100" height="100" viewBox="0 0 100 100" fill="none">
+          <rect x="14" y="8" width="58" height="76" rx="5" fill="url(#nbrown)"/>
+          <defs>
+            <linearGradient id="nbrown" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#2a1a04"/>
+              <stop offset="55%" stop-color="#6b4a1a"/>
+              <stop offset="100%" stop-color="#3d2508"/>
+            </linearGradient>
+          </defs>
+          <rect x="14" y="8" width="7" height="76" rx="3" fill="#1a0e02"/>
+          <line x1="26" y1="28" x2="66" y2="28" stroke="rgba(255,215,0,0.25)" stroke-width="1"/>
+          <line x1="26" y1="38" x2="66" y2="38" stroke="rgba(255,215,0,0.25)" stroke-width="1"/>
+          <line x1="26" y1="48" x2="66" y2="48" stroke="rgba(255,215,0,0.25)" stroke-width="1"/>
+          <line x1="26" y1="58" x2="66" y2="58" stroke="rgba(255,215,0,0.25)" stroke-width="1"/>
+          <line x1="26" y1="68" x2="66" y2="68" stroke="rgba(255,215,0,0.25)" stroke-width="1"/>
+          <text x="26" y="22" font-size="9" fill="#ffd700" font-weight="700" font-family="Inter" opacity="0.8">PUBITY</text>
+          <!-- AI Pen -->
+          <rect x="76" y="20" width="8" height="60" rx="4" fill="url(#peng)"/>
+          <defs>
+            <linearGradient id="peng" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ffd700"/>
+              <stop offset="60%" stop-color="#b8960a"/>
+              <stop offset="100%" stop-color="#5c3a00"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="80" cy="83" rx="4" ry="2.5" fill="#ffd700" opacity="0.5"/>
+          <circle cx="80" cy="22" r="3" fill="#ffd700"/>
+        </svg>
+      </div>
+      <div class="gift-item-body">
+        <div class="gift-item-name">Mulberry Notebook + AI Smart Pen</div>
+        <div class="gift-item-desc">Full-grain leather. Gold foil Pubity emboss. AI pen digitises notes in real time.</div>
+        <div class="gift-item-footer">
+          <span class="gift-item-tag">✦ Luxury + tech</span>
+          <span class="gift-item-arrow">↗</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- AirTag / Bluetooth Tracker -->
+    <a class="gift-item" href="https://promo.tagbrandedmerch.com/product/mfi-certified-apple-bluetooth-tracker-mficabt" target="_blank">
+      <div class="gift-item-img">
+        <img src="https://pinpoint-production-bucket.s3.amazonaws.com/pinpoint_supplier_webp/890%20-%20MFi%20Certified%20Bluetooth%20Tracker/images/3MFICBT.webp" alt="Apple Bluetooth Tracker">
+      </div>
+      <div class="gift-item-body">
+        <div class="gift-item-name">MFi Apple Bluetooth Tracker</div>
+        <div class="gift-item-desc">Find My certified. Clip to bag or keys — never lose luggage again. Pubity branded.</div>
+        <div class="gift-item-footer">
+          <span class="gift-item-tag">📍 Never lose the bag</span>
+          <span class="gift-item-arrow">↗</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- QR Business Card -->
+    <div class="gift-item" style="cursor:default;">
+      <div class="gift-item-img">
+        <svg width="100" height="100" viewBox="0 0 100 100" fill="none">
+          <!-- Card -->
+          <rect x="10" y="22" width="80" height="56" rx="8" fill="#111"/>
+          <rect x="10" y="22" width="80" height="56" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+          <!-- QR code mockup -->
+          <rect x="20" y="32" width="22" height="22" rx="2" fill="#1a2a3a"/>
+          <rect x="22" y="34" width="8" height="8" rx="1" fill="#4fa3ff" opacity="0.7"/>
+          <rect x="32" y="34" width="8" height="8" rx="1" fill="#4fa3ff" opacity="0.7"/>
+          <rect x="22" y="44" width="8" height="8" rx="1" fill="#4fa3ff" opacity="0.7"/>
+          <rect x="32" y="44" width="4" height="4" fill="#4fa3ff" opacity="0.4"/>
+          <!-- Text lines -->
+          <rect x="48" y="34" width="32" height="4" rx="2" fill="#1e2a3a"/>
+          <rect x="48" y="42" width="24" height="3" rx="1.5" fill="#1e2a3a"/>
+          <rect x="48" y="50" width="20" height="3" rx="1.5" fill="#1e2a3a"/>
+          <!-- Pubity wordmark -->
+          <text x="48" y="65" font-size="9" fill="#4fa3ff" font-weight="800" font-family="Inter" opacity="0.6">PUBITY</text>
+          <!-- Footer line -->
+          <rect x="20" y="70" width="60" height="1" rx="0.5" fill="#1a2a3a"/>
+          <text x="20" y="75" font-size="6" fill="#333" font-family="Inter">"Thank you for joining this journey with us."</text>
+        </svg>
+      </div>
+      <div class="gift-item-body">
+        <div class="gift-item-name">Pubity Quote Card + QR Code</div>
+        <div class="gift-item-desc">"Thank you for joining this journey with us." QR links to all Pubity platforms.</div>
+        <div class="gift-item-footer">
+          <span class="gift-item-tag">🃏 In every pack</span>
+          <span class="gift-item-arrow"></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TOTAL -->
+  <div class="total-strip">
+    <div class="total-left">
+      <h4>Estimated Pack Value</h4>
+      <p>6 items · Personalised tissue paper included · Embroidered bag · Engraved Stanley</p>
+    </div>
+    <div>
+      <div class="total-price">£180–240 <span>per client</span></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- NOTES -->
+<div class="travel-notes">
+  <div class="note-card">
+    <h4>🎯 Who is this for?</h4>
+    <p>VIP and strategic clients — especially those Pubity is taking to Cannes Lions, POSSIBLE Miami, or key industry events. This pack travels with them.</p>
+  </div>
+  <div class="note-card">
+    <h4>✦ What makes it special</h4>
+    <p>Every item is functional for travel. The bag is the gift AND the packaging. The AI earphones + tracker are genuinely useful in international settings — this pack says "we know your world."</p>
+  </div>
+  <div class="note-card">
+    <h4>📦 Fulfillment notes</h4>
+    <p>Allow 5–7 working days for engraving and embroidery. Stanley personalised separately. Eco duffel from Tag Branded Merch. Mulberry notebook via direct order.</p>
+  </div>
+</div>
+
+<div class="travel-footer">
+  PUBITY GROUP &nbsp;·&nbsp; TRAVEL GIFT PACK 2026 &nbsp;·&nbsp; PREPARED BY RACHEL BARNETT, SALES ACCOUNT MANAGER &nbsp;·&nbsp; FOR INTERNAL USE
+</div>
+
+
+</div>
+
+</body>
+</html>
